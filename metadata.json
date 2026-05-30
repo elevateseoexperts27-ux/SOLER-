@@ -1,0 +1,6 @@
+{
+  "name": "Alternative Electric",
+  "description": "#1 Solar Installer in Bahria Town, Rawalpindi. Premium on-grid, hybrid solar systems and net metering services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
